@@ -22,7 +22,7 @@ The way the program works is by randomly shuffling an array containing the lette
     `sprintf(card[19], "%c%c%c%c%c", w, c, g, l, t);`
     `sprintf(card[20], "%c%c%c%c%c", v, f, d, n, t);`
 
-All 21 cards (13 in the four-letter version) now contain a list of strings which follow the rule, which is that each string has precisely one character in common with every other string. Then, the cards are checked one by one to see if the string is actually a valid English word. If a card fails the check, the letters are reshuffled and plugged into the cards.
+All 21 cards (13 in the four-letter version) now contain a list of strings which follow the rule, which is that each string has precisely one character in common with every other string. Then, the cards are checked one by one to see if the string (or any permutation of the string) is actually a valid English word. If a card fails the check, the letters are reshuffled and plugged into the cards.
 
 Version 1:
 Simply checks using binary search on an array of English words, and reshuffles as soon as a card fails the check.
